@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/prod
+    username: admin
+    password: SuperSecret123!
+  redis:
+    host: redis.internal
+    password: r3d1s_p4ss

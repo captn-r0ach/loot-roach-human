@@ -1,0 +1,4 @@
+employee_id,name,email,ssn,salary
+1001,John Smith,john@corp.com,123-45-6789,85000
+1002,Jane Doe,jane@corp.com,987-65-4321,92000
+1003,Bob Wilson,bob@corp.com,456-78-9012,78000
